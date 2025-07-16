@@ -39,7 +39,7 @@ namespace PROYECTO_FERRETERIA
 
         private void materialButton1_Click(object sender, EventArgs e)
         {
-            System.OutOfMemoryException ex = null;
+            System.OutOfMemoryException ex = true;
         }
     }
 }

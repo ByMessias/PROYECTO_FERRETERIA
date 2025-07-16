@@ -36,5 +36,10 @@ namespace PROYECTO_FERRETERIA
             // Para --secondary-accent, puede que necesites usar un color personalizado si no hay una coincidencia directa.
             // MaterialSkin no admite directamente variables CSS personalizadas, pero puedes elegir los colores predefinidos más cercanos.
         }
+
+        private void materialButton1_Click(object sender, EventArgs e)
+        {
+            System.OutOfMemoryException ex = null;
+        }
     }
 }

@@ -34,5 +34,15 @@ namespace PROYECTO_FERRETERIA
         {
 
         }
+
+        private void iconButton2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void materialLabel1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

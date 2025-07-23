@@ -18,28 +18,21 @@ namespace PROYECTO_FERRETERIA
         {
             InitializeComponent();
 
-            var materialSkinManager = MaterialSkinManager.Instance;
-            materialSkinManager.AddFormToManage(this);
-            materialSkinManager.Theme = MaterialSkinManager.Themes.LIGHT; // O DARK
-            materialSkinManager.ColorScheme = new ColorScheme(
-                Primary.BlueGrey800, Primary.BlueGrey900,
-                Primary.BlueGrey500, Accent.LightBlue200,
-                TextShade.WHITE
-            );
-            // Personaliza los colores para que coincidan con tus variables CSS:
-            // --primary-bg: #F8F8F8; (Gris claro)
-            // --secondary-accent: #B0E0E6; (Azul pastel)
-            // --text-dark: #333333;
-            // --text-light: #666666;
-            // Tendrás que encontrar colores en MaterialSkin que se aproximen a estos.
-            // Por ejemplo, Primary.BlueGrey50 podría ser similar a #F8F8F8.
-            // Para --secondary-accent, puede que necesites usar un color personalizado si no hay una coincidencia directa.
-            // MaterialSkin no admite directamente variables CSS personalizadas, pero puedes elegir los colores predefinidos más cercanos.
         }
 
         private void materialButton1_Click(object sender, EventArgs e)
         {
-            System.OutOfMemoryException ex = true;
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void iconButton1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
